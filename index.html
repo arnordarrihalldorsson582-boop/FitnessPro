@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="is">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FitnessPro</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#00c6ff,#0072ff);
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:30px;
+}
+
+.card{
+    background:white;
+    color:#333;
+    margin:20px;
+    padding:20px;
+    border-radius:20px;
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+}
+
+h2{
+    margin-bottom:15px;
+}
+
+.progress{
+    width:100%;
+    height:25px;
+    background:#ddd;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.bar{
+    width:60%;
+    height:100%;
+    background:linear-gradient(to right,#00e676,#00c853);
+}
+
+button{
+    width:100%;
+    padding:15px;
+    margin-top:10px;
+    border:none;
+    border-radius:15px;
+    background:#0072ff;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0056cc;
+}
+
+.badge{
+    display:inline-block;
+    background:gold;
+    color:black;
+    padding:10px 15px;
+    border-radius:20px;
+    margin:5px;
+    font-weight:bold;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>🏃 FitnessPro</h1>
+<p>Fylgstu með hreyfingunni þinni!</p>
+</header>
+
+<div class="card">
+<h2>🎯 Daglegt markmið</h2>
+<p>30 mínútur</p>
+<div class="progress">
+<div class="bar"></div>
+</div>
+<p>60% lokið</p>
+</div>
+
+<div class="card">
+<h2>➕ Skrá æfingu</h2>
+
+<button>🚶 Ganga</button>
+<button>🏃 Hlaup</button>
+<button>🚴 Hjól</button>
+<button>🏊 Sund</button>
+<button>💪 Styrktaræfing</button>
+
+</div>
+
+<div class="card">
+<h2>🏅 Verðlaun</h2>
+
+<span class="badge">🥇 Byrjandi</span>
+<span class="badge">🔥 7 dagar í röð</span>
+<span class="badge">🏆 100 mínútur</span>
+
+</div>
+
+<div class="card">
+<h2>📅 Saga</h2>
+
+<p>✅ Mánudagur - 25 mín</p>
+<p>✅ Þriðjudagur - 40 mín</p>
+<p>✅ Miðvikudagur - 30 mín</p>
+
+</div>
+
+<footer>
+<h3>FitnessPro © 2026</h3>
+</footer>
+
+</body>
+</html>
